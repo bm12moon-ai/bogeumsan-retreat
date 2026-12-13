@@ -8,7 +8,21 @@
   <meta property="og:title" content="복음산 장로교회 전인치유센터"><meta property="og:description" content="함께 예배하고 말씀 안에서 하나 되는 곳. 여주 교회 수련회 공간 · 이용 문의 010-4742-2777">
   <meta property="og:image" content="https://bogeumsan-retreat.blithe-glade-8271.chatgpt.site/assets/entrance-clean.webp">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23263e32'/%3E%3Cpath d='M32 13v38M21 26h22' stroke='%23c7b68b' stroke-width='4'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+  <script>
+    if (matchMedia('(max-width: 700px), (pointer: coarse)').matches &&
+        (!location.hash || location.hash === '#spaces')) {
+      if (location.hash) {
+        history.replaceState(history.state, '', location.pathname + location.search);
+      }
+      history.scrollRestoration = 'manual';
+      window.addEventListener('pageshow', event => {
+        if (!event.persisted && !location.hash) {
+          window.scrollTo({top: 0, behavior: 'instant'});
+        }
+      }, {once: true});
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css"><script src="app.js?v=natural-scroll" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로가기</a>
